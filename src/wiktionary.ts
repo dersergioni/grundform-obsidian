@@ -32,7 +32,7 @@ interface Lexeme {
 
 const kTimeoutMs = 10_000;
 // Wikimedia asks clients to name themselves with a way to reach the author.
-const kHeaders = { "Api-User-Agent": "grundform (https://github.com/dersergioni/grundform)" };
+const kHeaders = { "Api-User-Agent": "grundform (https://github.com/dersergioni/grundform-obsidian)" };
 const kHosts: Record<string, string> = { de: "de.wiktionary.org", fr: "fr.wiktionary.org" };
 const kGermanArticles: Record<string, string> = { m: "der", f: "die", n: "das" };
 

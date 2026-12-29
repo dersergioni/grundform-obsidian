@@ -117,7 +117,10 @@ export const postWithFetch: PostJson = async (url, headers, body, timeoutMs) => 
 // Wikimedia limits clients that do not name themselves in User-Agent, which Obsidian cannot set but Node.js can.
 export const getWithFetch: GetText = async (url, headers, timeoutMs) => {
     const response = await fetch(url, {
-        headers: { "User-Agent": "grundform-prototype (https://github.com/dersergioni/grundform)", ...headers },
+        headers: {
+            "User-Agent": "grundform-prototype (https://github.com/dersergioni/grundform-obsidian)",
+            ...headers,
+        },
         signal: AbortSignal.timeout(timeoutMs),
     });
     return { status: response.status, text: await response.text() };

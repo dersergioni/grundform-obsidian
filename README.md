@@ -40,8 +40,8 @@ You need:
 
 grundform is not in the community plugin catalog yet. Install it in one of two ways:
 
-- **From the release:** download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/dersergioni/grundform/releases/latest) into the folder `.obsidian/plugins/grundform/` of your vault, which you create. Then open Settings → Community plugins in Obsidian, turn community plugins on if they are off, reload the list of installed plugins and enable grundform.
-- **With BRAT:** install the community plugin [BRAT](https://github.com/TfTHacker/obsidian42-brat) and run its command "Add a beta plugin for testing". Enter `dersergioni/grundform`, choose Latest version, leave "Enable after installing the plugin" checked and press Add plugin; without a version chosen the button does nothing. BRAT installs the latest release and, when Obsidian starts, updates the plugin to each new one.
+- **From the release:** download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/dersergioni/grundform-obsidian/releases/latest) into the folder `.obsidian/plugins/grundform/` of your vault, which you create. Then open Settings → Community plugins in Obsidian, turn community plugins on if they are off, reload the list of installed plugins and enable grundform.
+- **With BRAT:** install the community plugin [BRAT](https://github.com/TfTHacker/obsidian42-brat) and run its command "Add a beta plugin for testing". Enter `dersergioni/grundform-obsidian`, choose Latest version, leave "Enable after installing the plugin" checked and press Add plugin; without a version chosen the button does nothing. BRAT installs the latest release and, when Obsidian starts, updates the plugin to each new one.
 
 To build the plugin from source instead, see [Development](#development).
 
@@ -321,8 +321,8 @@ To build the plugin from source you need Node.js 24 or later:
 1. Clone the repository and install the dependencies:
 
    ```bash
-   git clone https://github.com/dersergioni/grundform.git
-   cd grundform
+   git clone https://github.com/dersergioni/grundform-obsidian.git
+   cd grundform-obsidian
    npm install
    ```
 
